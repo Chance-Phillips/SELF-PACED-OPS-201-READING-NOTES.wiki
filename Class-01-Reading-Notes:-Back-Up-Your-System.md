@@ -1,4 +1,4 @@
-Creating backups in the IT world is one of the most important habits to get into early on. In the realm of cybersecurity specifically, this is true because it always provides us a clean copy to load if a portion of the project is compromised, or if we have to terminate our work early due to some unforseen attack or intrusion.  
+The built in ability to revert to a working setup for an OS could be extremely useful in any aspect of the IT world. For instance, if you were installing new/updated drivers for a peripheral device and chose the wrong settings or worse the wrong drive, being able to start over fresh in a matter of minutes could save hours/days of trying to find the mistake. In the cybersecurity realm, it would allow a person to revert back any changed to software, registry, or drivers made by attackers, allowing for a quicker resolution to the threat. 
 
 1. What is the purpose of the Windows System Restore tool?
     * The Windows System Restore tool allows you to "restore" a windows system to the last point designated as a clear restore point. This reversion covers the software, registry, and drive configuration.
