@@ -1,7 +1,7 @@
 Creating backups in the IT world is one of the most important habits to get into early on. In the realm of cybersecurity specifically, this is true because it always provides us a clean copy to load if a portion of the project is compromised, or if we have to terminate our work early due to some unforseen attack or intrusion.  
 
 1. What is the purpose of the Windows System Restore tool?
-    * The Windows System Restore tool allows you to "restore" a windows system to the last point designated as a clear restore point. This reversion covers the software,registry,and drive configuration.
+    * The Windows System Restore tool allows you to "restore" a windows system to the last point designated as a clear restore point. This reversion covers the software, registry, and drive configuration.
 1. How long does it usually take to use the System Restore tool in Windows?
     * This process typically takes 10-30 minutes for most issues.
 1. How do you start a System Restore from the command prompt?
