@@ -9,6 +9,6 @@ Creating backups in the IT world is one of the most important habits to get into
 1. What options are available if System Restore did not fix the problem?
     * There are two options if the issue still exists after System Restore is completed. The first option would be to simply select an older restore point from which to launch another attempt with the System Restore tool, assuming there is an older option available. Outside of that you would have to move on and continue troubleshooting.
 
-##Things I want to know more about
+## Things I want to know more about
 1. How to create new "restore points"
 1. Why this tool doesn't affect your files inside Windows. If it reverts to an older version of everything else, how does it avoid files created after the restore point?
