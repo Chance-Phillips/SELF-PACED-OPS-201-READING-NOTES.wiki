@@ -1,0 +1,18 @@
+    Understanding the most basic level of an IT help desk position would be important to anyone interested in a career in tech. For most a help desk job would be the easiest entry level position to enter the field. For those who might not be interested in that role, it is still important to understand the challenges and responsibilities of the job because there is a high likelihood of working in close proximity to help desk professionals at some point in their careers.
+ 
+1. What role does the help desk professional play within an organization, particularly in relation to customers?
+    * Help desk professionals play a vital role within tech driven organizations. They are the outer most face of a given company when consumers are experiencing issues. They are responsible for a customer's real first impression of their company. Therefore, ideally, they have well developed communication skills.
+
+1. The article differentiates between hard and soft skills. In your culture or community, are there specific skills that are highly valued? How do they compare to the skills mentioned in the article?
+    * The military has a very unique view on hard vs. soft skills. Anyone can be taught the hard skills that are required to do various jobs, but soft skills are by far the most important asset for progression. At all level service members are evaluated by a board of superior officers for promotion to the next grade. Some of the most technically qualified individuals are passed over for promotion simply because they aren't able to impress this board. This shares a direct similarity to the examples given in this article of communication skills and personal skills.
+
+1. Why have security skills become more important in recent years for help desk technicians?
+    * Security skills are constantly becoming more important because attacks continue to evolve. The sheer number of individuals that are able to successfully implement cyber-attacks has grown exponentially over the last 10 years. This means that malware threats have become such a common issue that level 1 professionals have to be able to identify and counteract basic malware. Meaning that base level IT help desk professionals need to have these security skills.
+
+1. How do writing skills and critical thinking skills play a vital role in the work of help desk technicians?
+     * Writing skills are vital to most every organization. In the world of IT help desks it means the difference between being able to communicate a clear picture of an issue you worked to the next higher level. Another role writing skills can play is in the vein of searchable knowledge bases. If a company compiles all of the reports given into a stokehold of info to be used in the future, then being able to clearly describe an issue and the solutions found would be crucial. Critical thinking is the base of what any IT help desk professional does on a daily basis. Being able to take information given by a customer and evaluate that critically allows the professional to apply their knowledge of the system in question to solve the problem. Which is the persons main role. Solving problems.
+
+**Things I want to know more about 
+    * When did the job market start to lack soft skills to such a high degree?
+    * Are employers really willing to let a position go vacant over hiring someone with subpar soft skills?
+    * Are these soft skills equally as important in other areas of IT? More specifically, are there areas where people without well-developed soft skills more readily employed?
