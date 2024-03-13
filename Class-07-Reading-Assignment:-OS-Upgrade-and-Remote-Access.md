@@ -1,3 +1,5 @@
+Being able to utilize both Bash and PowerShell would make anyone a strong IT professional. In the case of cybersecurity however, it would make that much more of a difference. A person able to use either shell would be able to do any form of Red/White hatting for basically any company in todays market. It would also make a company's cybersecurity specialist that much more adept at finding, stopping, and preventing potential threats. Another way this applies is the simple fact that if you only know one or the other, and have to work on a station that is using the opposite shell from what you are used to, you would be at a disadvantage.
+
 1. What is the difference between Bash and PowerShell?
    * The first main difference between Bash and PowerShell is that Bash is used in Unix based system, while PowerShell is used primarily in Windows. The next difference is the syntax they use, Bash is a more traditional script while PowerShell resembles more of C#. Another difference is that PowerShell offers more advance features within a Windows System
 
