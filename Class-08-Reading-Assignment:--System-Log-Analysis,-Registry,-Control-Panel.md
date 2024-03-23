@@ -15,6 +15,6 @@ Being able to hack the registry on Windows will be a useful tool for any IT prof
 1. Imagine you’re explaining the concept of the Windows Registry to someone who has never used a computer before. How would you make this explanation culturally relevant and relatable to their life experiences or background?
     * I would describe the Windows Registry as a book of rules that you can update and change to create desired circumstances. This rule book allows you to create specific rules for different circumstances. You can make them as vague or as specific as you like.
 
-##Things I would like to know more about:
+## Things I would like to know more about:
 * If the registry is a collection of databases, does it include the settings form things like the MBR? And if so, why?
 * Are there any limitations to what you can "hack"?
